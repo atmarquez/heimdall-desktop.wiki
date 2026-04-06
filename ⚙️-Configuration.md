@@ -4,10 +4,10 @@ Configuration is accessed via the **Options** dialog.
 
 Available sections:
 
-- Configuration-General
-- Configuration-Appearance
-- Configuration-Quick-Buttons
-- Configuration-Scripts
-- Configuration-Advanced
-- Server
-- Configuration-Logs
+- [Configuration-General](Configuration-General)
+- [Configuration-Appearance](Configuration-Appearance)
+- [Configuration-Quick-Buttons](Configuration-Quick-Buttons)
+- [Configuration-Scripts](Configuration-Scripts)
+- [Configuration-Advanced](Configuration-Advanced)
+- [Configuration-Server](Configuration-Server)
+- [Configuration-Logs](Configuration-Logs)
