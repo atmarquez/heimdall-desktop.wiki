@@ -11,13 +11,13 @@
 ## Configuration
 
 - [Configuration](⚙️-Configuration)
-  - [General](Configuration–General)
-  - [Appearance](Configuration–Appearance)
-  - [Quick Buttons](Configuration–Quick-Buttons)
-  - [Scripts and Tasks](Configuration–Scripts-and-Tasks)
-  - [Advanced](Configuration–Advanced)
-  - [Server](Configuration–Server)
-  - [Logs](Configuration–Logs)
+  - [General](Configuration-General)
+  - [Appearance](Configuration-Appearance)
+  - [Quick Buttons](Configuration-Quick-Buttons)
+  - [Scripts and Tasks](Configuration-Scripts-and-Tasks)
+  - [Advanced](Configuration-Advanced)
+  - [Server](Configuration-Server)
+  - [Logs](Configuration-Logs)
 
 ---
 
