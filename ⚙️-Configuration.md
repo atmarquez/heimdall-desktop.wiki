@@ -8,6 +8,6 @@ Available sections:
 - [Configuration-Appearance](Configuration-Appearance)
 - [Configuration-Quick-Buttons](Configuration-Quick-Buttons)
 - [Configuration-Scripts](Configuration-Scripts)
-- [Configuration-Advanced](Configuration-Advanced)
+- [Configuration-Advanced](Configuration---Advanced)
 - [Configuration-Server](Configuration-Server)
 - [Configuration-Logs](Configuration-Logs)
