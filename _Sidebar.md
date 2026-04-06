@@ -31,7 +31,7 @@
 ## Security & Development
 
 - [Security Model](🛡️-Security-Model)
-- [Development Notes](🧑-Development-Notes)
+- [Development Notes](🧑‍💻-Development-Notes)
 
 ---
 
