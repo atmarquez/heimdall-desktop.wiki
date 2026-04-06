@@ -3,7 +3,7 @@
 - [Home](🏠-Heimdall-Desktop-Wiki)
 - [Overview](📄-Overview)
 - [Installation](💾-Installation)
-- [Basic-Usage](▶️-Basic Usage)
+- [Basic-Usage](▶️-Basic-Usage)
 - [Roadmap](🛣️-Roadmap)
 
 ---
