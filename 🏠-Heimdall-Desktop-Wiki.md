@@ -19,7 +19,7 @@ It is aimed at power users, technicians, and administrators.
 
 ## Contents
 
-- [Overview](📄Overview)
+- [Overview](📄 Overview)
 - [Installation](Installation)
 - [Basic Usage](Basic-Usage)
 - [Configuration](Configuration)
